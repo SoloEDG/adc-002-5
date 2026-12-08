@@ -6,14 +6,18 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "typecheck:test": "tsc --noEmit -p tsconfig.test.json",
+    "build": "vite build",
+    "test": "node --experimental-strip-types --test test/frame.test.ts",
+    "verify": "node --experimental-strip-types test/verify-report.ts"
   },
   "dependencies": {
+    "lucide-react": "^0.577.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "lucide-react": "^0.577.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "typescript": "~5.9.3",
